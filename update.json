@@ -1,7 +1,9 @@
 {
-  "pack": 1,
-  "minVersionCode": 2,
-  "files": {},
+  "pack": 2,
+  "minVersionCode": 3,
+  "files": {
+    "chibi_calm": "7d1c61538f67b9d7971252fd3aba7d76b23dbaad374fd18e930450278d6f17be"
+  },
   "motion": {
     "squash": [
       0.07,
