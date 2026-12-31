@@ -1,8 +1,9 @@
 {
-  "pack": 2,
-  "minVersionCode": 3,
-  "files": {
-    "chibi_calm": "7d1c61538f67b9d7971252fd3aba7d76b23dbaad374fd18e930450278d6f17be"
+  "pack": 3,
+  "minVersionCode": 5,
+  "files": {},
+  "sounds": {
+    "pet": "057f0cd6e08fd54e23b8781849cfbea85c632af2ea9af708bafefff9ddd24825"
   },
   "motion": {
     "squash": [
@@ -19,6 +20,20 @@
       0.22,
       0.16
     ],
-    "joyAfter": 8
+    "stages": [
+      [
+        0,
+        "surprised"
+      ],
+      [
+        1,
+        "happy"
+      ],
+      [
+        8,
+        "joy"
+      ]
+    ],
+    "roomX": 0.45
   }
 }
